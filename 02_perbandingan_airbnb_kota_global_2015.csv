@@ -1,0 +1,5 @@
+kota,tahun,jumlah_listing_airbnb,persen_dari_total_hunian,persen_dari_unit_sewa,tarif_airbnb_per_hari_eur,sewa_jangka_panjang_per_hari_eur,hari_sewa_airbnb_setara_sebulan,sumber_jurnal
+Barcelona,2015,16951,2.06,6.84,71,11,10,Garcia-Lopez et al. (2020) - Journal of Urban Economics
+New York,2015,45260,1.31,1.92,131,59,14,Garcia-Lopez et al. (2020) - Journal of Urban Economics
+Los Angeles,2015,30000,0.86,1.56,114,75,20,Garcia-Lopez et al. (2020) - Journal of Urban Economics
+Paris,2015,35000,2.56,4.97,81,37,14,Garcia-Lopez et al. (2020) - Journal of Urban Economics

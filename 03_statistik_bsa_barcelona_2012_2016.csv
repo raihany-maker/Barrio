@@ -1,0 +1,5 @@
+kelompok_wilayah,tahun,rata_rata_listing_airbnb,harga_sewa_eur_per_m2,harga_penawaran_jual_eur_per_m2,harga_transaksi_jual_eur_per_m2,populasi_rata_rata,kepadatan_penduduk,rata_rata_usia,proporsi_penduduk_asing,ukuran_rumah_tangga,tingkat_pengangguran_persen,indeks_pendapatan_relatif,sumber_jurnal
+All_BSAs,2012,2.79,11.83,3250,2269,6978,0.03,43.36,0.18,2.47,10.48,98.37,Garcia-Lopez et al. (2020) - Journal of Urban Economics
+High_Airbnb_Areas_Top_Decile,2012,13.35,12.93,3338,2356,7750,0.04,42.1,0.32,2.41,10.81,96.48,Garcia-Lopez et al. (2020) - Journal of Urban Economics
+All_BSAs,2016,47.84,16.39,3753,2619,6973,0.03,43.69,0.17,2.48,7.8,102.78,Garcia-Lopez et al. (2020) - Journal of Urban Economics
+High_Airbnb_Areas_Top_Decile,2016,178.58,20.19,4282,3027,7514,0.04,42.08,0.33,2.41,7.83,104.58,Garcia-Lopez et al. (2020) - Journal of Urban Economics

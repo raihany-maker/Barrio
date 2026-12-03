@@ -1,0 +1,20 @@
+studi_kasus,indikator,periode_tahun,nilai,satuan,sumber_jurnal
+HomeExchange_Barcelona,Pangsa Penawaran Distrik Eixample,2012,27.2,persen,Russo & Quaglieri (2016) in Russo & Richards
+HomeExchange_Barcelona,Pangsa Penawaran Distrik Ciutat Vella,2012,15.2,persen,Russo & Quaglieri (2016) in Russo & Richards
+HomeExchange_Barcelona,Pangsa Penawaran Distrik Sarria-Sant Gervasi,2012,13.6,persen,Russo & Quaglieri (2016) in Russo & Richards
+HomeExchange_Barcelona,Pertukaran di Kota Barcelona vs Luar Kota (Provinsi),2012,78.7,persen_dalam_kota,Russo & Quaglieri (2016) in Russo & Richards
+HomeExchange_Paris,Pertukaran di Kota Paris vs Luar Kota (Ile-de-France),2012,78.6,persen_dalam_kota,Russo & Quaglieri (2016) in Russo & Richards
+HomeExchange_Global,Pangsa Pertukaran Amerika Serikat,2012,26.2,persen_pertukaran,Russo & Quaglieri (2016) in Russo & Richards
+HomeExchange_Global,Pangsa Pertukaran Prancis,2012,18.2,persen_pertukaran,Russo & Quaglieri (2016) in Russo & Richards
+HomeExchange_Global,Pangsa Pertukaran Australia,2012,5.0,persen_pertukaran,Russo & Quaglieri (2016) in Russo & Richards
+Airbnb_Berlin_Survey,Biaya Layanan Tamu Airbnb (Guest Service Fee),2013,9.0,persen_rata_rata_rentang_6_12,Bialski (2016) in Russo & Richards
+Airbnb_Berlin_Survey,Sampel Host Survei Berlin (Respons 10%),2013,400.0,responden_dari_4000,Bialski (2016) in Russo & Richards
+Airbnb_Berlin_Survey,Sampel Guest Survei Berlin (Respons 7%),2013,716.0,responden_dari_11000,Bialski (2016) in Russo & Richards
+Addiopizzo_Travel_Sisilia,Bisnis Anggota Pizzo-Free Tahun 2006,2006,100.0,unit_bisnis,Forno & Garibaldi (2016) in Russo & Richards
+Addiopizzo_Travel_Sisilia,Bisnis Anggota Pizzo-Free Tahun 2010,2010,454.0,unit_bisnis,Forno & Garibaldi (2016) in Russo & Richards
+Addiopizzo_Travel_Sisilia,Bisnis Anggota Pizzo-Free Tahun 2014,2014,932.0,unit_bisnis,Forno & Garibaldi (2016) in Russo & Richards
+Addiopizzo_Travel_Sisilia,Total Hari Tur Terlaksana,2009-2014,879.0,hari_tur,Forno & Garibaldi (2016) in Russo & Richards
+Addiopizzo_Travel_Sisilia,Total Peserta Tur Etis,2009-2014,9900.0,peserta,Forno & Garibaldi (2016) in Russo & Richards
+Addiopizzo_Travel_Sisilia,Total Pendapatan Addiopizzo Travel,2009-2014,615000.0,eur,Forno & Garibaldi (2016) in Russo & Richards
+Addiopizzo_Travel_Sisilia,Proporsi Peserta Pelajar & Mahasiswa (15-25 thn),2009-2014,70.0,persen_pelanggan,Forno & Garibaldi (2016) in Russo & Richards
+Addiopizzo_Travel_Sisilia,Proporsi Wisatawan Individu (50-70 thn),2009-2014,30.0,persen_pelanggan,Forno & Garibaldi (2016) in Russo & Richards

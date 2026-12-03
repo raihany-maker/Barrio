@@ -1,0 +1,27 @@
+sumber_jurnal,kota,metode_model,indikator_dampak,nilai_estimasi,satuan,standard_error,signifikansi
+Garcia-Lopez et al. (2020),Barcelona,Rata-rata Lingkungan (+54 listing),Kenaikan Harga Sewa,1.9,persen,,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Rata-rata Lingkungan (+54 listing),Kenaikan Harga Transaksi Properti,4.6,persen,,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Rata-rata Lingkungan (+54 listing),Kenaikan Harga Penawaran Properti,3.7,persen,,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Top Decile / High Airbnb (+200 listing),Kenaikan Harga Sewa,7.0,persen,,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Top Decile / High Airbnb (+200 listing),Kenaikan Harga Transaksi Properti,17.0,persen,,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Top Decile / High Airbnb (+200 listing),Kenaikan Harga Penawaran Properti,14.0,persen,,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Baseline Panel Fixed Effects (+100 listing),Kenaikan Harga Sewa,3.5,persen,0.9,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Baseline Panel Fixed Effects (+100 listing),Kenaikan Harga Transaksi Properti,8.5,persen,1.6,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Baseline Panel Fixed Effects (+100 listing),Kenaikan Harga Penawaran Properti,6.8,persen,0.9,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,Baseline Panel Fixed Effects (+100 listing),Perubahan Jumlah Rumah Tangga Residen,-2.4,persen,0.6,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,IV Tourist Amenities x Google Trends (+100 listing),Kenaikan Harga Sewa,2.2,persen,1.1,p<0.05
+Garcia-Lopez et al. (2020),Barcelona,IV Tourist Amenities x Google Trends (+100 listing),Kenaikan Harga Transaksi Properti,12.3,persen,2.0,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,IV Tourist Amenities x Google Trends (+100 listing),Kenaikan Harga Penawaran Properti,7.4,persen,1.4,p<0.01
+Garcia-Lopez et al. (2020),Barcelona,IV Sagrada Familia (+100 listing),Kenaikan Harga Sewa,9.5,persen,3.8,p<0.05
+Garcia-Lopez et al. (2020),Barcelona,IV Sagrada Familia (+100 listing),Kenaikan Harga Transaksi Properti,12.0,persen,5.2,p<0.05
+Garcia-Lopez et al. (2020),Barcelona,IV Sagrada Familia (+100 listing),Kenaikan Harga Penawaran Properti,10.1,persen,4.4,p<0.05
+Valente et al. (2023),Amsterdam,Bayesian Panel Model (R2=0.79),Efek Airbnb per 1000 hunian ke Stabilitas Hunian,-0.18,koefisien_beta_std,0.08,p<=0.05
+Valente et al. (2023),Amsterdam,Bayesian Panel Model (R2=0.79),Efek Harga Sewa ke Stabilitas Hunian,-0.17,koefisien_beta_std,0.07,p<=0.01
+Valente et al. (2023),Amsterdam,Bayesian Panel Model (R2=0.79),Efek Harga Rumah ke Stabilitas Hunian,-0.14,koefisien_beta_std,0.13,tidak_signifikan
+Valente et al. (2023),Amsterdam,Bayesian Panel Model (R2=0.79),Efek Kepuasan Lingkungan ke Stabilitas Hunian,0.41,koefisien_beta_std,0.07,p<=0.001
+Valente et al. (2023),Amsterdam,Mediation Analysis (R2=0.74),Efek Tidak Langsung Airbnb -> Sewa -> Stabilitas,-0.05,koefisien_beta_std,0.03,p<=0.05
+Valente et al. (2023),Barcelona,Bayesian Panel Model (R2=0.83),Efek Airbnb per 1000 hunian ke Stabilitas Hunian,-0.31,koefisien_beta_std,0.09,p<=0.001
+Valente et al. (2023),Barcelona,Bayesian Panel Model (R2=0.83),Efek Harga Sewa ke Stabilitas Hunian,-0.17,koefisien_beta_std,0.13,tidak_signifikan
+Valente et al. (2023),Barcelona,Bayesian Panel Model (R2=0.83),Efek Harga Rumah ke Stabilitas Hunian,-0.21,koefisien_beta_std,0.06,p<=0.001
+Valente et al. (2023),Barcelona,Bayesian Panel Model (R2=0.83),Efek Pendapatan Rumah Tangga ke Stabilitas Hunian,0.38,koefisien_beta_std,0.15,p<=0.01
+Valente et al. (2023),Barcelona,Mediation Analysis (R2=0.86),Efek Tidak Langsung Airbnb -> Harga Rumah -> Stabilitas,-0.06,koefisien_beta_std,0.02,p<=0.01

@@ -1,0 +1,7 @@
+kategori_bintang,jumlah_hotel_sampel,persen_sampel,persen_populasi_365_hotel,perubahan_pendapatan_2008_2013_persen,roe_2013_persen,rata_rata_karyawan,rata_rata_aset_eur,rata_rata_leverage_persen,rata_rata_airbnb_radius_1km,sumber_jurnal
+Bintang_1,2,4.7,9.3,,,,,,,Aznar et al. (2017) - Intangible Capital
+Bintang_2,5,11.6,9.9,15.39,10.67,,,,,Aznar et al. (2017) - Intangible Capital
+Bintang_3,12,27.9,31.8,-1.2,7.57,,,,,Aznar et al. (2017) - Intangible Capital
+Bintang_4,21,48.8,41.9,-6.46,3.47,,,,,Aznar et al. (2017) - Intangible Capital
+Bintang_5,3,7.0,7.1,-16.1,3.93,,,,,Aznar et al. (2017) - Intangible Capital
+Total_Sampel_43_Hotel,43,100.0,100.0,-11.6,5.584,52.77,14364798.58,39.28,1806.88,Aznar et al. (2017) - Intangible Capital

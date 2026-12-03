@@ -1,0 +1,20 @@
+kategori,indikator_wilayah,periode_tahun,nilai_utama,satuan_utama,nilai_pembanding,satuan_pembanding,sumber_jurnal
+Penetrasi_Airbnb_2015,Kota Barcelona,2015,14539.0,unit_listing,2.2,persen_rumah_tangga,Cocola Gant (2016) - Sociological Research Online
+Penetrasi_Airbnb_2015,Distrik Ciutat Vella,2015,,unit_listing,9.6,persen_rumah_tangga,Cocola Gant (2016) - Sociological Research Online
+Penetrasi_Airbnb_2015,Barri Gotic,2015,1191.0,unit_listing,16.8,persen_rumah_tangga,Cocola Gant (2016) - Sociological Research Online
+Kapasitas_Akomodasi_2018,"Barri Gotic (Hotel, Hostel, Airbnb)",2018,1308.0,total_properti_64hotel_50hostel_1194airbnb,71.0,tempat_tidur_per_100_penduduk,Cocola-Gant & Lopez-Gay (2020) - Urban Studies
+Demografi_Barri_Gotic,Kepemilikan Rumah Barri Gotic vs Barcelona,2017,27.4,persen_barri_gotic,58.9,persen_rata_rata_barcelona,Cocola-Gant & Lopez-Gay (2020) - Urban Studies
+Demografi_Barri_Gotic,Lulusan Sarjana Usia 20-34 Tahun,1991_vs_2011,25.0,persen_tahun_1991,65.0,persen_tahun_2011,Cocola-Gant & Lopez-Gay (2020) - Urban Studies
+Demografi_Barri_Gotic,Penurunan Populasi Lansia >65 Tahun,1998-2016,-50.0,persen_perubahan,,NA,Cocola-Gant & Lopez-Gay (2020) - Urban Studies
+Demografi_Barri_Gotic,Proporsi Warga Kelahiran Asing (Usia 25-39),1998-2016,65.0,persen_usia_25_39,60.0,persen_eropa_barat_dan_amerika_utara,Cocola-Gant & Lopez-Gay (2020) - Urban Studies
+Demografi_Barri_Gotic,Penduduk Lahir di Provinsi Barcelona (Usia 25-39),1998-2016,17.0,persen_barri_gotic,48.0,persen_rata_rata_barcelona,Cocola-Gant & Lopez-Gay (2020) - Urban Studies
+Demografi_Barri_Gotic,Perubahan Neto Penduduk Spanyol vs Asing,1998-2016,-4000.0,penduduk_spanyol,5000.0,penduduk_asing,Cocola-Gant & Lopez-Gay (2020) - Urban Studies
+Alasan_Pindah_Warga_Gotic,Kondisi Lingkungan Berubah (Survei N=220),2015,45.8,persen_responden,,NA,Cocola Gant (2015) - RC21 Conference
+Alasan_Pindah_Warga_Gotic,Kombinasi Masalah Hunian dan Lingkungan,2015,27.3,persen_responden,,NA,Cocola Gant (2015) - RC21 Conference
+Alasan_Pindah_Warga_Gotic,Masalah Perumahan Murni (Sewa/Kontrak),2015,16.6,persen_responden,,NA,Cocola Gant (2015) - RC21 Conference
+Alasan_Pindah_Warga_Gotic,Alasan Lain (Keluarga/Pekerjaan),2015,10.3,persen_responden,,NA,Cocola Gant (2015) - RC21 Conference
+Gelembung_Sewa_dan_PEUAT,Kenaikan Harga Sewa Barcelona (2013-2016),2013-2016,23.0,persen_kenaikan,10.12,persen_kenaikan_per_m2_2016,Blanco-Romero et al. (2018) - Sustainability
+Gelembung_Sewa_dan_PEUAT,Penyewa Menghabiskan >40% Pendapatan,2017,40.0,persen_penyewa_barcelona,43.3,persen_penyewa_spanyol_overexposed,Blanco-Romero et al. (2018) - Sustainability
+Gelembung_Sewa_dan_PEUAT,Listing Inside Airbnb Dec 2016 (Total vs Seluruh Unit),2016,17369.0,total_listing_airbnb,50.4,persen_seluruh_unit_apartemen,Blanco-Romero et al. (2018) - Sustainability
+Gelembung_Sewa_dan_PEUAT,PEUAT Zona 1 (Pertumbuhan Negatif - Ciutat Vella/Eixample),2017,60.0,persen_lebih_pasokan_kota,69.0,persen_rasio_pengunjung_vs_warga_gotic,Blanco-Romero et al. (2018) - Sustainability
+Gelembung_Sewa_dan_PEUAT,PEUAT Zona 2 (Pemeliharaan - Sants/Sagrada Familia),2017,11.0,persen_rasio_pengunjung_vs_warga,,NA,Blanco-Romero et al. (2018) - Sustainability
